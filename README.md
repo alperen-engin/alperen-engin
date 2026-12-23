@@ -11,3 +11,18 @@
     alt="Yazı Animasyonu"
   />
 </p>
+
+<CodeBlock language="html" editable>
+<h2 align="center">🐍 My Contribution Snake</h2>
+
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/alperen-engin/alperen-engin/output/github-snake-dark.svg"
+    />
+
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/alperen-engin/alperen-engin/output/github-snake.svg"
+    />
